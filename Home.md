@@ -26,7 +26,8 @@ El intercomunicador Safe & Sound es un producto para motociclistas que buscan co
 * Cumplir con normas establecidas para circuitos impresos
 
 ## Diagrama de bloques de hardware
-![image](https://user-images.githubusercontent.com/70417923/176802881-6589b52b-f3fa-4d63-bf35-48be4f29f117.png)
+
+![Diagrama funcionamiento](https://user-images.githubusercontent.com/47614558/176817757-6402a00c-a302-4451-b309-36d8a9eb6c31.png)
 
 ## Diagrama general de funcionamiento
 [Diagrama de funcionamiento](https://github.com/dviracachas/Safe-and-Sound/blob/main/Imagenes/Funcionamiento_safe_and_sound.pdf)
