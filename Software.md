@@ -1,6 +1,5 @@
 # Implementación de Software
  
-_Librerías diferentes/especiales_
 
 <p align="center">
     <img width="200" src=https://openthread.io/images/ot-contrib-espressif.png>
