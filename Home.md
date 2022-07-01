@@ -29,5 +29,5 @@ El intercomunicador Safe & Sound es un producto para motociclistas que buscan co
 ![image](https://user-images.githubusercontent.com/70417923/176802881-6589b52b-f3fa-4d63-bf35-48be4f29f117.png)
 
 ## Diagrama general de funcionamiento
-[Diagrama de funcionamiento](Imagenes/Funcionamiento_safe_and_sound.pdf)
-
+[Diagrama de funcionamiento](Safe-and-Sound/Imagenes/Funcionamiento_safe_and_sound.pdf)
+Funcionamiento_safe_and_sound.pdf
