@@ -83,6 +83,44 @@ Para la reproducción del audio se conectó directamente el amplificador mostrad
 | GND       | GND    |
 | VIN       | 3.3 V  |
 
+En el siguiente enlace puede acceder al Datasheet del componente: [Datasheet MAX98357](https://pdf1.alldatasheet.com/datasheet-pdf/view/1340641/MAXIM/MAX98357.html)
+
+#### Micrófono MEMS INMP441
+El INMP441 es un micrófono MEMS (Micro Electro Mechanical System) de 3,3 V que utiliza Inter-IC Sound (I2S) para comunicarse con dispositivos capaces de grabar audio a través de la interfaz I2S. El INMP441 es una excelente opción para entradas de voz, localización de sonido y otras aplicaciones en las que se puede usar una matriz de micrófonos para identificar y caracterizar sistemas acústicos. Su funcionamiento está basado en un condensador de placas paralelas Electrec, la separación entre las placas varía según las ondas de sonido que golpean el diagrama.
+<p align="center">
+    <img width="200" src=https://images.squarespace-cdn.com/content/v1/59b037304c0dbfb092fbe894/1606073617428-ZFEMZHPBWWLQD5ZWEV4V/INMP441_handheld.JPG?format=2500w>
+</p>
+Algunas de las características del micrófono INMP441 son:
+
+* interfaz Digital I2S con datos de alta precisión de 24 bits.
+
+* Relación señal-ruido alta 61 dBA.
+
+* Alta sensibilidad-26 dBFS.
+
+* Respuesta de frecuencia estable de 60Hz a 15 kHz.
+
+* Bajo consumo de energía: bajo consumo de corriente 1,4 mA.
+
+A continuación, se muestran los pines de conexión con su correspondiente pin en la ESP32:
+| NMP441 connection | ESP32  |
+| ------------- | ------------- |
+| SCK | GPIO14    |
+| SD | GPIO32   |
+| WS | GPIO15    |
+| L/R | GND    |
+| GND       | GND  |
+|VDD   | VDD3.3    |
+
+Si bien revisamos otras opciones de micrófono como la placa SPH0645 y el micrófono MAX9814, el micrófono INMP441 según fuentes consultadas ofrece mejores prestaciones y es mucho menos ruidoso que el resto. [ESP32 Audio Input - INMP441 and SPH0645 MEMS I2S Breakout Boards](https://www.youtube.com/watch?v=3g7l5bm7fZ8)
+
+En el siguiente enlace puede acceder al Datasheet del componente: [Datasheet INMP441](https://invensense.tdk.com/wp-content/uploads/2015/02/INMP441.pdf)
+
+
+
+
+
+
 
 ### Acelerómetro ADXL335:
 Con el fin de identificar cambios repentinos de la velocidad e inclinación del usuario (posibles accidentes) se usará el acelerómetro ADXL335 de 3 ejes mediante el cual es posible medir aceleraciones. Este módulo es ideal para aplicaciones de detección de inclinación gracias a que con este es posible medir la aceleracion estática de la gravedad así como la aceleración dinámica resultante de movimientos, choques o vibraciones. Las mediciones ejecutadas por este acelerómetro serán procesadas por medio de la Esp32 con el fin de interpretarlas de modo que se identifiquen posibles accidentes para la emisión de alertas. El acelerómetro se observa en la siguiente imagen: 
