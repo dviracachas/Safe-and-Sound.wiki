@@ -9,7 +9,7 @@ Se selecciona esta tarjeta chip teniendo en cuenta que esta permite una variedad
 </p>
 
 
-Para este caso en específico se usará el Bluetooth para conectar el intercomunicador con un teléfono móvil, de este modo se transmitirán y recibirán señales de voz y de audio entre estos dos dispositivos. El procesamiento de datos se realizará una vez se reciban señales del acelerometro que se describirá posteriormente.
+Para este caso en específico se usará el Bluetooth para conectar el intercomunicador con un teléfono móvil, de este modo se transmitirán y recibirán señales de voz y de audio entre estos dos dispositivos. El procesamiento de datos se realizará una vez se reciban señales del acelerómetro que se describirá posteriormente.
 La tarjeta Esp32-WROOM-32 tiene las siguientes especificaciones según su fabricante: 
 * Tensión de operación/Fuente de alimentación: 3.0V – 3.6V.
 * Corriente de operación: 80mA promedio.
@@ -23,6 +23,9 @@ La tarjeta Esp32-WROOM-32 tiene las siguientes especificaciones según su fabric
 * Microprocesador: Xtensa® single-/dual-core 32-bit LX6.
 * ROM: 448KB.
 * SRAM: 520KB.
+
+En el siguiente enlace puede acceder al Datasheet del componente: [Datasheet ESP-WROOM-32](https://octopart.com/datasheet/esp32-wroom-32-espressif+systems-91025511)
+
 
 El proyecto se dividirá en 4 partes, desde donde se abordará y se empezará a trabajar:
 * Audio Bluetooth
@@ -136,6 +139,10 @@ Especificaciones básicas de operación:
 * Rango de temperatura para su funcionamiento: -40°C ~ + 85°C
 * Rango de medición: +/-3g.
 * Salida: Análoga.
+
+
+En el siguiente enlace puede acceder al Datasheet del componente: [Datasheet ADXL335](https://pdf1.alldatasheet.com/datasheet-pdf/view/250056/AD/ADXL335.html)
+
 
 ### Interfaz
 Para poder controlar las diferentes funcionalidades que tiene el dispositivo, se usarán pulsadores SMD sobre la placa PCB mostrados a continuación, los  cuales tienen el poder de controlar la conexión Bluetooth, el reinicio del dispositivo en dado caso, y un botón multiuso para la conexión con el celular para, por ejemplo, controlar la música.
