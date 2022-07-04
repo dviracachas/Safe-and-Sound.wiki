@@ -1,3 +1,4 @@
-#Diseño de la Caja 
+# Diseño de la Caja 
 
-Una vez diseñada el circuito esquemático y obtenida la PCB, se tomaron las respectivas medidas con el fin de diseñar la "caja" mediante la cual se presentará el intercomunicador
+Una vez diseñada el circuito esquemático, obtenida la PCB y dispuestos los componentes sobre la esta, se tomaron las respectivas medidas con el fin de diseñar la "caja" , siendo esta la presentación principal del intercomunicador.
+
