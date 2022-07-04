@@ -39,6 +39,26 @@ Ampificador clase D (amplificador de switcheo de alta eficiencia) con entrada de
     <img width="200" src=https://user-images.githubusercontent.com/47614558/176816637-b064acb9-e6c9-4de6-95f3-8074ab78f88d.jpg>
 </p>
 
+## Requerimientos Funcionales:
+
+- Flexibilidad de escoger la ganancia, lo cuál permite escoger el punto de volumen más óptimo para el usuario
+- Chip incluye filtros de variación de la tensión de entrada (PSRR), lo que se traduce a una señal de salida más limpia.
+
+## Requerimientos Técnicos:
+
+- Flexibilidad de escoger la ganancia, de forma que da flexibilidad para escoger la potencia más pertinente, que cumpla con el requerimiento funcional y a la vez que cumpla con los requerimientos de potencia.
+- Controladores del protocolo I2S vienen por defecto en la Onion Omega 2, lo cuál facilita la compatibilidad.
+- Chip incluye filtros de la tensión de entrada,
+
+## **Aspectos técnicos**
+
+- Potencia de salida: 3.2W a 4Ω, 10% THD (total harmonic distortion), 1.8W a 8Ω, 10% THD, alimentado con 5V
+- PSRR: 77 dB typ a 1KHz
+- Tasas de muestreo I2S desde 8kHz hasta 96kHz
+- No requiere MCLK
+- Reducción de los sonidos tipo click + Pop
+- Cinco ganancias seleccionables por cada pin: 3dB, 6dB, 9dB, 12dB, 15dB
+- Protección térmica
 
 
 Especificaciones: 
@@ -50,6 +70,18 @@ Especificaciones:
 * Posibles ganancias de amplificación: 3, 6, 9, 12 y 15 dB.
 * Frecuencia de muestreo: 8kHz – 96kHz.
 * Salidas de audio: izquierda, derecha o (derecha+izquierda)/2.
+
+Para la reproducción del audio se conectó directamente el amplificador mostrado anteriormente a los pines de la ESP32, los cuales no tienen preferencia alguna para el funcionamiento del protocolo I2S. Finalmente se conectan los pines del amplificador a la ESP32 de la siguiente manera.
+
+| MAX98357 (I2S Protocol)  | ESP32 |
+| ------------- | ------------- |
+| LRC (WS)  | 22     |
+| BCLK (SCK)| 26     |
+| DIN (SD)  | 21     |
+| GAIN      | GND    |
+| SD        | No se conecta  |
+| GND       | GND    |
+| VIN       | 3.3 V  |
 
 
 ### Acelerómetro ADXL335:
@@ -76,3 +108,19 @@ Para poder controlar las diferentes funcionalidades que tiene el dispositivo, se
  <img src="https://user-images.githubusercontent.com/47614558/173197911-b2592da1-8276-4eb9-a8dc-3fed8646f97d.PNG" width="150">
 </p>
 Así mismo, se puede observar en la imagen anterior de la parte derecha, el interruptor a usar para el encendido y apagado del sistema completo. De igual manera, se contará con un LED que avisará al usuario, dependiendo de la frecuencia con que se ilumine, diferentes funciones que se estén ejecutando, sobretodo relacionadas con la conexión Bluetooth.
+
+## Anti-rebote
+Se puede usar el siguiente circuito para estabilizar la señal de cierre y apertura el boton.
+
+<p align="center">
+    <img width="200" src=https://user-images.githubusercontent.com/47614558/177198964-aa8ef755-d3cf-423a-af7b-a848e35ba879.png>
+</p>
+
+Cuando se trabaje con la señal HIGH del GPIO a 3.3 V se deben usar los siguientes componentes:
+
+
+| Component  | Value  |
+| ------------- | ------------- |
+| R1  | 50 kΩ    |
+| R2  | 5 kΩ     |
+| C   | 100 nF     |
