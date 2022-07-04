@@ -8,7 +8,7 @@ En este repositorio se encuentra el desarrollo de la propuesta de proyecto reali
 * David Santiago Viracachá Suárez
 
 ## Descripción general
-El intercomunicador Safe & Sound es un producto para motociclistas que buscan comunicarse con sus pasajeros o hacer uso de funciones de audio por medio de su teléfono celular, como lo puede ser recibir indicaciones de alguna aplicación de mapas. Además, es un producto que busca la seguridad del usuario, emitiendo alertas de velocidad e implementando detección de accidentes para realizar llamadas de emergencia haciendo uso del teléfono.
+El intercomunicador Safe & Sound es un producto para motociclistas que buscan comunicarse con sus pasajeros o hacer uso de funciones de audio por medio de su teléfono celular, como lo puede ser recibir indicaciones de alguna aplicación de mapas. Además, es un producto que busca la seguridad del usuario, emitiendo alertas de velocidad e implementando detección de accidentes para realizar llamadas de emergencia por medio del teléfono.
 
 ## Requerimientos funcionales
 * Conectarse a otro dispositivo igual o un teléfono mediante Bluetooth
