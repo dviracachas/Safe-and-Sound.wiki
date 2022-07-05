@@ -18,7 +18,7 @@ Para el diseño de la tapa superior fue necesario conocer  la ubicación de los 
 La tapa inferior se diseño teniendo en cuenta las medidas de la tapa superior, de modo que estas encajasen y cubrieran el intercomunicador, la tapa inferior es la siguiente: 
 
 <p align="center">
-    <img width="500" src="https://user-images.githubusercontent.com/79818014/177227705-b69c3cfa-4523-4611-9877-7ca88fac33a6.gif">
+    <img width="500" src="https://user-images.githubusercontent.com/79818014/177227922-8e27a9c0-40a1-4c6e-b422-5c553e161c2c.mp4">
 </p>
 
 Finalmente, se comprobó que las medidas fueran correctas y que las piezas acoplaran para realizar la impresión 3D, las piezas ya impresas quedaron de la siguiente manera: 
