@@ -15,7 +15,7 @@ Esta sección de software la distribuimos en tres grandes partes; Audio y comuni
 
 ## Detección de accidentes mediante acelerómetro.
 
-```c
+```
 #include <stdio.h>
 #include "driver/gpio.h"
 #include "freertos/FreeRTOS.h"
@@ -128,4 +128,118 @@ esp_err_t set_adc(void)
 
     adc1_config_channel_atten(ADC1_CHANNEL_6, ADC_ATTEN_DB_11);
     adc1_config_width(ADC_WIDTH_BIT_12);
-}```
+}
+```
+
+
+### Implementación de botones
+A continuación se muestra el conteo de segundos en que un botón esta presionado y las acciones que este genera cuando cierta cantidad de segundos pasa.
+
+```
+#include <stdio.h>
+#include "driver/gpio.h"
+#include "freertos/FreeRTOS.h"
+#include "freertos/task.h"
+#include "freertos/semphr.h"
+ 
+#define ESP_INTR_FLAG_DEFAULT 0
+ 
+#define BLINK_LED 12
+#define GPIO_INPUT_IO_0 25
+int buttonCount = 0;
+int i = 0;
+ 
+SemaphoreHandle_t xSemaphore = NULL;
+ 
+TaskHandle_t printVariableTask = NULL;
+ 
+void printVariable(void *pvParameter) {
+ 
+    int a = (int) pvParameter;
+    while (1) {
+ 
+        printf("A is a: %d \n", a++);
+        vTaskDelay(1000 / portTICK_RATE_MS);
+        
+    }
+}
+// interrupt service routine, called when the button is pressed
+void IRAM_ATTR button_isr_handler(void* arg) {
+ 
+    // notify the button task
+    xSemaphoreGiveFromISR(xSemaphore, NULL);
+ 
+}
+// task that will react to button clicks
+void button_task(void* arg) {
+ 
+    // infinite loop
+    for(;;) {
+ 
+        // wait for the notification from the ISR
+        if(xSemaphoreTake(xSemaphore,portMAX_DELAY) == pdTRUE) {
+            int buttonState = gpio_get_level(GPIO_INPUT_IO_0);
+ 
+            while(gpio_get_level(GPIO_INPUT_IO_0) == 1) { //code stucks here!!!!
+                
+                buttonCount++;
+                printf("GPIO_INPUT_IO_0 %d\n", buttonState);
+                printf("Button pressed! %d \n", buttonCount);
+                vTaskDelay(1000 / portTICK_RATE_MS);
+                
+                if (buttonCount>=5){
+                    buttonCount=0;
+                }
+                else if (buttonCount==2)
+                {
+                    gpio_set_level(BLINK_LED, 1);
+                    vTaskDelay(200 / portTICK_RATE_MS);
+                    gpio_set_level(BLINK_LED, 0);
+                    vTaskDelay(200 / portTICK_RATE_MS);
+                    gpio_set_level(BLINK_LED, 1);
+                    vTaskDelay(200 / portTICK_RATE_MS);
+                    gpio_set_level(BLINK_LED, 0);
+                    vTaskDelay(200 / portTICK_RATE_MS);
+                    gpio_set_level(BLINK_LED, 1);
+                    vTaskDelay(200 / portTICK_RATE_MS);
+                    gpio_set_level(BLINK_LED, 0);
+                    buttonCount=0;
+                }
+                
+                }
+            //buttonCount=0; aqui sirve a medias (random) / mejor acá
+        }
+         //buttonCount=0; aqui sirve a medias (random)
+    }
+    
+}
+ 
+void app_main()
+{
+    // create the binary semaphore
+    xSemaphore = xSemaphoreCreateBinary();
+ 
+    // configure button and led pins as GPIO pins
+    gpio_pad_select_gpio(GPIO_INPUT_IO_0);
+    gpio_pad_select_gpio(BLINK_LED);
+ 
+    // set the correct direction
+    gpio_set_direction(GPIO_INPUT_IO_0, GPIO_MODE_INPUT);
+    gpio_set_direction(BLINK_LED, GPIO_MODE_OUTPUT);
+ 
+    // enable interrupt on falling (1->0) edge for button pin
+    gpio_set_intr_type(GPIO_INPUT_IO_0, GPIO_INTR_POSEDGE);
+ 
+    // start the task that will handle the button
+    xTaskCreate(button_task, "button_task", 2048, NULL, 10, NULL);
+    // install ISR service with default configuration
+    gpio_install_isr_service(ESP_INTR_FLAG_DEFAULT);
+ 
+    // attach the interrupt service routine
+    gpio_isr_handler_add(GPIO_INPUT_IO_0, button_isr_handler, NULL);
+ 
+    int pass = 25;
+    xTaskCreate(&printVariable, "printVariable", 2048, (void*) pass, 5, &printVariableTask);
+ 
+}
+```
