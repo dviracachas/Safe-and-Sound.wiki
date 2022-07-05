@@ -30,3 +30,6 @@ Finalmente, se comprobó que las medidas fueran correctas y que las piezas acopl
 
 
 
+https://user-images.githubusercontent.com/79818014/177227922-8e27a9c0-40a1-4c6e-b422-5c553e161c2c.mp4
+
+
