@@ -130,7 +130,8 @@ esp_err_t set_adc(void)
     adc1_config_width(ADC_WIDTH_BIT_12);
 }
 ```
-
+A continuación se incluye una muestra del funcionamiento del detector de accidentes en donde se estaba realizando el ajuste de sensibilidad al acelerómetro.
+[Prueba preliminar del código y ajuste de sensibilidad](https://drive.google.com/file/d/1V7wDXzoV6wictvHi8ONKd5AHCdtEL4in/view?usp=sharing)
 
 ### Implementación de botones
 A continuación se muestra el conteo de segundos en que un botón esta presionado y las acciones que este genera cuando cierta cantidad de segundos pasa.
