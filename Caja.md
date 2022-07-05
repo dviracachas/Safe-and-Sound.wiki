@@ -9,13 +9,6 @@ El diseño de la caja se dividió en dos piezas, tapa superior y tapa inferior, 
 
 Para el diseño de la tapa superior fue necesario conocer  la ubicación de los botones de usuario, el switch de encendido/apagado y el puerto de carga micro usb tipo B, pues sobre esta se harán los orificios que permitirán al usuario dar manejo al intercomunicador, la tapa superior es la siguiente:
 
-<figure class="video_container">
-  <video controls="true" allowfullscreen="true" poster="path/to/poster_image.png">
-    <source src="[path/to/video.mp4](https://user-images.githubusercontent.com/79818014/177228530-6f0d2431-b466-417d-9b9c-aca9bdeca1a7.mp4)" type="video/mp4">
-  </video>
-
-https://user-images.githubusercontent.com/79818014/177228530-6f0d2431-b466-417d-9b9c-aca9bdeca1a7.mp4
-
 
 </figure>
 <p align="center">
