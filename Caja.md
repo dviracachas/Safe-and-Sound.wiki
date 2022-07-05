@@ -22,7 +22,7 @@ La tapa inferior se diseño teniendo en cuenta las medidas de la tapa superior, 
     <img width="500" src="https://user-images.githubusercontent.com/79818014/177228369-792f2670-10f7-4713-b272-36ddfedc28aa.gif">
 </p>
 
-Finalmente, se comprobó que las medidas fueran correctas y que las piezas se acoplaran para realizar la impresión 3D, en este caso fue necesario cambiar un poco las medidas de las piezas, dejando así espacios de más para el acople de las partes, pues en la impresión 3D se deben dejar espacios de margen para garantizar el encaje de los componentes, por ejemplo, el radio de los botones reales es de 3mm y los orificios se dejaron de 5mm y así con el resto de orificios.
+Finalmente, se comprobó que las medidas fueran correctas y que las piezas se acoplaran para realizar la impresión 3D, en este caso fue necesario cambiar un poco las medidas de las piezas dejando así espacios de más para el acople de las partes, pues en la impresión 3D se deben dejar espacios de margen para garantizar el encaje de los componentes, por ejemplo, el radio de los botones reales es de 3mm y los orificios se dejaron de 5mm y así con el resto de orificios.
 
 Las piezas ya impresas quedaron de la siguiente manera: 
 
