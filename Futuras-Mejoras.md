@@ -1,1 +1,1 @@
-img
+![funciones.JPG](https://github.com/dviracachas/Safe-and-Sound/blob/main/Imagenes/funciones.JPG)
