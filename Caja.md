@@ -33,3 +33,4 @@ Finalmente, se comprobó que las medidas fueran correctas y que las piezas acopl
 https://user-images.githubusercontent.com/79818014/177227922-8e27a9c0-40a1-4c6e-b422-5c553e161c2c.mp4
 
 
+<iframe class="video" width="560" height="315" src="https://www.youtube.com/embed/kkpT66y-Xlg" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
