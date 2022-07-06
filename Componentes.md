@@ -2,6 +2,23 @@
 
 ## Componentes empleados
 
+* ESP32-WROOM-32
+* Acelerómetro ADXL335.
+* Batería de litio de 3.7V y 280mAh.
+* Amplificador de Audio MAX98357 I2S 3W clase D
+* Módulo Micrófono Mems I2s Inmp441
+* Mini Altavoces.
+* Conectores de diversos tipos.
+* Resistores.
+* Capacitores
+* Potenciómetro.
+* Pulsadores.
+* Leds.
+* Conector Micro-USB hembra.
+* Switch Deslizante.
+
+
+
 ### ESP32
 Se selecciona esta tarjeta chip teniendo en cuenta que esta permite una variedad de aplicaciones gracias a que mediante sus pines es posible la conexión de diferentes periféricos, cuenta con Wi-Fi, Bluetooth y Bluetooth LE MCU, permite el procesamiento de datos y es común en aplicaciones electrónicas portátiles alimentadas por batería. La tarjeta mencionada se ve a continuación:
 <p align="center">
