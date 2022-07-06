@@ -13,4 +13,7 @@ En el siguiente enlace se encuentra la prueba del audio, en el que se conecta el
 
 https://user-images.githubusercontent.com/47614558/177435656-6f0ce057-4234-4b82-b0fe-43c8f4bad7e7.mp4
 
+### Prueba Acelerómetro
+A continuación se incluye una muestra del funcionamiento del detector de accidentes en donde se estaba realizando el ajuste de sensibilidad al acelerómetro.
+[Prueba preliminar del código y ajuste de sensibilidad](https://drive.google.com/file/d/1V7wDXzoV6wictvHi8ONKd5AHCdtEL4in/view?usp=sharing)
 
